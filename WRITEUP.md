@@ -4,8 +4,8 @@
 
 **Task.** Predict P(watched) for a user–video-post pair. Metric: one global ROC-AUC over all rows.
 **Constraint.** Each row must be predicted from that row's features alone (serving-time rule).
-**Primary submission (Fixed Blend v9w40).** Public AUC 0.83481; holdout AUC 0.84130 (test-mix weighted 0.84023).
-**Backup (Fixed Blend v7).** Public AUC 0.83477; holdout AUC 0.84126 (test-mix 0.84018).
+**Primary submission (Fixed Blend v9w40).** Public AUC 0.83481; **private AUC 0.83660** (69th of 121); holdout AUC 0.84130 (test-mix weighted 0.84023).
+**Backup (Fixed Blend v7).** Public AUC 0.83477; private 0.83653; holdout AUC 0.84126 (test-mix 0.84018).
 Earlier frozen blends: v1 0.83447 · v2b 0.83460 · v3 0.83462 · v5 0.83471 · v6h 0.83476 · v8 0.83470 · v9 0.83479.
 
 ---

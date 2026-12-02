@@ -7,7 +7,8 @@ Predict the probability that a user watches a video post. Metric: global ROC-AUC
 Request-level columns appear in exactly one place: the *teacher* in `teacher.py`, which only makes soft training
 targets for row-only student networks and never scores a test row (see WRITEUP.md §7).
 
-Final submission: **Fixed Blend v9w40**: public AUC 0.83481, holdout 0.84130. Backup: Fixed Blend v7, 0.83477.
+Final submission: **Fixed Blend v9w40**: public AUC 0.83481, **private AUC 0.83660**, holdout 0.84130. Backup: Fixed Blend v7, public 0.83477, private 0.83653.
+Final private leaderboard: 69th of 121 teams.
 
 ## Rule compliance at a glance (for reviewers)
 - [x] Every model that scores a test row sees **only that row's features**: no request_id grouping, no counts or
